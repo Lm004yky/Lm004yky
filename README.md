@@ -1,6 +1,9 @@
-### Hi, I'm Ykylas 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Ykylas Nurkhan: iOS, AI/ML and full-stack engineer" width="100%">
+</picture>
 
-iOS, AI/ML and full-stack engineer from Almaty. I build native apps, the web and backend around them, and models that work with real data. Outside of product work, I'm into neuroscience and brain–computer interfaces.
+Hi, I'm Ykylas 👋 iOS, AI/ML and full-stack engineer from Almaty. I build native apps, the web and backend around them, and models that work with real data. Outside of product work, I'm into neuroscience and brain–computer interfaces.
 
 **iOS**
 - [prism-ds](https://github.com/Lm004yky/prism-ds): UIKit design system with semantic tokens, Dynamic Type and snapshot tests
