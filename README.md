@@ -31,4 +31,9 @@ Hi, I'm Ykylas 👋 Software engineer and neuroscientist from Almaty. I build iO
 | Web | TypeScript, React, Next.js, Three.js |
 | Backend | Java, Spring Boot, PostgreSQL, Supabase, Docker |
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+  <img src="assets/contributions-light.svg" alt="2,102 contributions in the last year" width="100%">
+</picture>
+
 [ykylas-nurkhan.vercel.app](https://ykylas-nurkhan.vercel.app)
