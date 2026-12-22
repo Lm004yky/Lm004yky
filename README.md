@@ -33,7 +33,7 @@ Hi, I'm Ykylas 👋 Software engineer and neuroscientist from Almaty. I build iO
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
-  <img src="assets/contributions-light.svg" alt="2,102 contributions in the last year" width="100%">
+  <img src="assets/contributions-light.svg" alt="Contributions in the last year" width="100%">
 </picture>
 
 [ykylas-nurkhan.vercel.app](https://ykylas-nurkhan.vercel.app)
