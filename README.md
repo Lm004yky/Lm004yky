@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Ykylas Nurkhan: iOS, AI/ML and full-stack engineer" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static.webp">
+  <img src="assets/hero.webp" alt="Ykylas Nurkhan: iOS, AI/ML, full-stack, data science, neuroscience" width="100%">
 </picture>
 
 Hi, I'm Ykylas 👋 iOS, AI/ML and full-stack engineer from Almaty. I build native apps, the web and backend around them, and models that work with real data. Outside of product work, I'm into neuroscience and brain–computer interfaces.
